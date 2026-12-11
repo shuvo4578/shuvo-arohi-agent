@@ -1,0 +1,27 @@
+# Android / Gradle output
+.gradle/
+**/build/
+local.properties
+*.jks
+*.keystore
+*.apk
+*.aab
+.idea/
+*.iml
+.kotlin/
+.backups/
+error-backup/
+PHONE_ISSUES.md
+
+# Local secrets and personal data
+.env
+.env.*
+!.env.example
+*.db
+*.sqlite
+*.sqlite3
+*.log
+logs/
+
+# Editor / OS
+.DS_Store

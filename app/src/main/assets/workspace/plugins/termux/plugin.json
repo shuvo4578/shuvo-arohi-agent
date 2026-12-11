@@ -1,0 +1,7 @@
+{
+  "name": "termux",
+  "description": "Run shell commands in the Termux app: git, python, node, curl and anything else installed there.",
+  "tools": [
+    { "name": "run", "description": "Run a command line with bash in Termux and get what it printed.", "arguments": { "command": "The command line", "timeout_seconds": "Give up after this many seconds, default 60" }, "run": { "type": "builtin" } }
+  ]
+}

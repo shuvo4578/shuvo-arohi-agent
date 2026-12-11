@@ -1,0 +1,7 @@
+{
+  "name": "web",
+  "description": "Read pages and data from the internet.",
+  "tools": [
+    { "name": "fetch", "description": "Download an https link and return its text; HTML is reduced to plain text.", "arguments": { "url": "The https link" }, "run": { "type": "builtin" } }
+  ]
+}

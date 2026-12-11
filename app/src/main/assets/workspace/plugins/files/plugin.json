@@ -1,0 +1,10 @@
+{
+  "name": "files",
+  "description": "Read, write, list and delete files. A relative path is inside Arohi's shared project workspace, also mounted in Linux at /workspace.",
+  "tools": [
+    { "name": "list", "description": "List what a folder holds.", "arguments": { "path": "Folder path; empty means the shared project workspace" }, "run": { "type": "builtin" } },
+    { "name": "read", "description": "Read a text file.", "arguments": { "path": "File path" }, "run": { "type": "builtin" } },
+    { "name": "write", "description": "Create or replace a text file.", "arguments": { "path": "File path", "content": "The complete text", "append": "true to add to the end instead of replacing" }, "run": { "type": "builtin" } },
+    { "name": "delete", "description": "Delete one file or one empty folder.", "arguments": { "path": "File or folder path" }, "run": { "type": "builtin" } }
+  ]
+}

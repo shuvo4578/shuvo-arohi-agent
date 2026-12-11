@@ -1,0 +1,7 @@
+{
+  "name": "device",
+  "description": "Facts about this phone.",
+  "tools": [
+    { "name": "info", "description": "Model, Android version, battery, free storage, network, language and time zone.", "run": { "type": "builtin" } }
+  ]
+}
